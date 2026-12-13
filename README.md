@@ -2,7 +2,7 @@
 
 **Course:** CRS – Artificial Intelligence, Generative AI · **Assessment:** Formative Assessment 2 (Web App Building, API Integration, Deployment)
 
-**🌱 Live app:** _add the Streamlit Cloud link here after deploying_ · **FA-1 repo:** [agronova-smart-farming-fa1](https://github.com/kirtandabhii/agronova-smart-farming-fa1)
+**🌱 Live app:** [agronova-krishi-mitra.streamlit.app](https://agronova-krishi-mitra.streamlit.app) · **FA-1 repo:** [agronova-smart-farming-fa1](https://github.com/kirtandabhii/agronova-smart-farming-fa1)
 
 Most AI farm assistants send a question to a chatbot and print the reply. **Krishi Mitra shows its work.** Before it asks Gemini anything, it reads the live rain, heat and soil moisture for the farmer's exact field. Every answer comes back as numbered steps, each with a reason and the data it rests on. Then a six-point checklist tests the answer before the farmer sees it, and Gemini rewrites it if anything fails.
 
