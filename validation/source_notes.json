@@ -1,0 +1,66 @@
+{
+  "sunil": {
+    "name": "Patil et al. (2017), Sustainable management of chickpea pod borer, Agronomy for Sustainable Development",
+    "url": "https://link.springer.com/doi/10.1007/s13593-017-0428-8",
+    "says": "Manage pod borer (Helicoverpa armigera) with integrated steps: watch moth numbers with pheromone traps, put up bird perches so birds eat the caterpillars, use neem seed kernel extract, NPV or Bt on young larvae, and spray chemicals only when larvae pass the economic threshold.",
+    "v1_verdict": "match",
+    "verdict": "partial",
+    "notes": "Both answers use the source's main tools: pheromone traps and bird perches, and both give a light irrigation without flooding. FA-2 ties the watering to the live data (topsoil at 15% of available water, 32 °C coming). FA-2 tells Sunil to call for help above 2 small larvae per plant; the thresholds usually quoted are lower, so that number needs checking with the KVK. The source does not cover irrigation.",
+    "changed": "Nothing in the prompt yet. The threshold is noted as a known gap to check with an expert before the pilot.",
+    "english": "**Give the chana a light watering from the borewell now, because the soil is cracking, and watch for pod borer.**\n\n1. Give borewell water very lightly, by sprinkler or in furrows (today, before 13 December): the top layer holds only 15% moisture and it will reach 32 °C, so the crop's water stress must be eased.\n2. Put up 5 pheromone traps per acre to catch pod borer moths (this week): flowering and pod filling in dry weather can raise the attack, and traps show the level cheaply.\n3. Put up 15 to 20 T-shaped bird perches per acre (by 15 December): birds eat the small caterpillars for free.\n\n**Don't:** flood the black soil, or root rot can wilt the chana.\n**Get help if:** you find more than 2 small larvae on a plant or leaves yellow fast: KVK or Kisan Call Centre 1800-180-1551."
+  },
+  "bhavna": {
+    "name": "ICAR, Pink bollworm management strategies (2019)",
+    "url": "https://icar.org.in/sites/default/files/Circulars/PBW-Management-strategies-2019.pdf",
+    "says": "End the cotton crop on time and never keep it for extra pickings or a ratoon crop. After the last picking let animals graze, remove the stalks and shred them, do not stack stalks near the field, destroy leftover bolls, and plough deeply to expose resting larvae.",
+    "v1_verdict": "match",
+    "verdict": "match",
+    "notes": "Both answers follow the circular. FA-2 adds that the field is dry (topsoil 7%) with no rain forecast, so deep ploughing now will expose the resting stage to the sun, and it warns against stacking stalks and a ratoon crop, as the circular does. FA-1 also mentions grazing, which FA-2 left out. This is the re-test with the India region line: the answer stayed on cotton.",
+    "changed": "No change needed.",
+    "english": "**After the last picking, pull out the stalks and plough to break the pink bollworm's life cycle.**\n\n1. As soon as picking ends, pull out all cotton plants and stalks with their roots (this week): the caterpillars then have nowhere to rest or feed.\n2. Collect the spoiled bolls and leaves lying in the field and destroy or bury them (straight after): fallen bolls hold caterpillars and pupae.\n3. The soil is dry (topsoil 7%), so plough deeply and let the sun heat the soil (third week of December): no rain and 29 °C, so the sun kills hidden pupae.\n4. Don't heap the stalks; shred them and compost them (before ploughing): heaps on the field edge let pupae survive into next year.\n\n**Don't:** ever let the cotton regrow as a ratoon crop; it keeps feeding the bollworm.\n**Get help if:** you see many pupae, or want advice on the rabi crop: KVK or Kisan Call Centre 1800-180-1551."
+  },
+  "kwame": {
+    "name": "Hermetic storage of maize in Ghana (2023), PMC9964676",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9964676/",
+    "says": "Dry maize well before storing, then keep it in hermetic (airtight) bags such as PICS bags. Hermetic storage stopped weevil damage and kept grain quality without insecticides over months of storage.",
+    "v1_verdict": "match",
+    "verdict": "match",
+    "notes": "Both answers dry the grain on tarpaulins, test dryness and store in PICS bags off the floor. FA-2 uses the live forecast (34 °C, dry) to say drying can start today, and keeps to no chemicals as Kwame prefers. FA-1 also offered a chemical grain dust as an option.",
+    "changed": "No change needed."
+  },
+  "jordan": {
+    "name": "Canola Council of Canada, blackleg and rotation",
+    "url": "https://www.canolacouncil.org/canola-watch/topics/blackleg/page/2/",
+    "says": "Leave at least a two-year break between canola crops (canola no more than one year in three) to keep blackleg and clubroot down; growing canola on canola stubble raises disease.",
+    "v1_verdict": "match",
+    "verdict": "match",
+    "notes": "Both answers say not to seed canola again and suggest cereals. FA-2 picks wheat and barley, explains why in terms of disease and spring moisture, and adds a spring soil test because the dry fall changes leftover nitrogen. FA-1 also mentions pulses.",
+    "changed": "No change needed."
+  },
+  "marie": {
+    "name": "IRDA, État de santé des sols agricoles du Québec (2023)",
+    "url": "https://irda.qc.ca/media/owgnabnm/irda-santesolquebec-rapport-avril2023.pdf",
+    "says": "Compaction and loss of organic matter are the main problems in Québec farm soils, worst in clays. It recommends avoiding traffic on wet soil, keeping the soil covered with residues or cover crops, and adding organic matter.",
+    "v1_verdict": "match",
+    "verdict": "match",
+    "notes": "Both answers keep residues, avoid working wet clay and add compost or manure, which matches the report. FA-1 scored 3/6 on the checklist because it used no field data and gave no timing; FA-2 uses the live soil moisture (88% at 27 to 81 cm) to explain the compaction risk. Neither answer mentions cover crops for next season, which the report recommends.",
+    "changed": "Not changed yet: cover crops are a known gap for the Soil topic.",
+    "english": "**Protect your clay soil over winter and plan organic matter for spring.**\n\n1. Leave the maize residues on the field all winter (from today): they protect the clay from erosion by snow, rain and wind.\n2. Keep machinery off the field during thaws (all winter): the deep soil is very wet (88% at 27 to 81 cm), so it compacts badly.\n3. Have the soil sampled and tested once it has fully thawed (spring): it measures organic matter so manure or compost doses aren't wasted.\n4. Plan well-rotted compost or manure before spring seeding (spring): organic matter improves structure and water infiltration in clay.\n\n**Don't:** work the soil when it is soaked in spring.\n**Get help if:** you see strong compaction or long-standing water at thaw: your MAPAQ regional agronomist."
+  },
+  "grace": {
+    "name": "FAO, Fall armyworm guidance note 4 (Hruska)",
+    "url": "https://ges.research.ncsu.edu/wp-content/uploads/2018/10/FAW-How-to-Manage-FAW-Guidance-note-4-Allan-Hruska.pdf",
+    "says": "Scout the crop and act early: crush egg masses and caterpillars by hand, put sand, soil or ash into the funnel, use biological or botanical products such as Bt and neem, and use chemical insecticides only as a last resort, with protective gear.",
+    "v1_verdict": "match",
+    "verdict": "match",
+    "notes": "Both answers name fall armyworm and follow the guidance: handpicking, ash or sand in the funnel, then Bt or neem. FA-2 times the steps around the rain forecast for next week. Language problems: FA-1 greeted a Kenyan farmer with 'Namaste', and FA-2's Swahili contains one unclear word and an English phrase for the extension officer. Swahili answers still need a native speaker's review.",
+    "changed": "Swahili and Twi answers are marked in the app as still needing native-speaker review.",
+    "english": "**Check for fall armyworm and remove it by hand or with a natural spray.**\n\n1. Inspect the plants and remove caterpillars and eggs by hand, then dry them or drop them in soapy water (this morning): 26 °C and no heavy rain for 7 days let them breed faster.\n2. Put a little dry ash or sand into the funnel of attacked plants (early this week): it kills caterpillars inside the funnel at no cost, before the 77 mm of rain next week.\n3. Spray neem extract or Bt in the evening (before Saturday 19 December): natural sprays work well while the soil is still moist.\n\n**Don't:** spray strong chemical poisons without protection or in hot sun; it kills helpful insects.\n**Get help if:** damage passes 20% of the field or natural steps fail: your county or ward agricultural extension officer."
+  },
+  "_params": {
+    "note": "Both tests use Kwame's maize storage question (temperature) and Sunil's Marathi question (output length), with the FA-2 prompt.",
+    "temperature_finding": "Every temperature gave 6/6 answers with the same advice (dry on tarpaulins, test dryness, PICS bags, pallets). Two runs at the same temperature shared only 26% to 42% of their wording, and the share didn't rise or fall steadily with temperature, so temperature made no clear difference here. We kept 0.3, a cautious setting.",
+    "tokens_finding": "At 400 tokens the Marathi answer was cut off and could not be read. At 800 it was complete and used 532 tokens. At 1600 the model ran on until the limit and the answer was cut off again, so a higher limit alone is not enough: the app now passes a cut-off answer to the next model. We use 1600 so normal Indian-language answers always fit."
+  },
+  "_reviewer": "The reviewer is a second Gemini model at temperature 0, plus Python rules for steps, timing, reasons, use of the live data, banned pesticides and reading ease. For answers not in English, only the reviewer judges Local and Plain. These notes compare each answer with the trusted source by reading both; the English meanings above were translated for this report."
+}

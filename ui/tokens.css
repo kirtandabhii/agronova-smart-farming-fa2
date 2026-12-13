@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5rem; --text-2xl: 2rem; --text-3xl: 2.75rem;
+  --text-display-s: 1.5rem; --text-display: 2rem; --text-section: 1.25rem; --text-title: 1rem; --text-lead: 1.0625rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1200px; --gutter: 40px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  /* young leaf, rice-white, deep bark ink */
+  --color-paper: oklch(96% 0.035 125); --color-paper-2: oklch(99.4% 0.006 115); --color-paper-3: oklch(92.5% 0.05 125);
+  --color-sheet: oklch(99.4% 0.006 115);
+  --color-ink: oklch(23% 0.025 85); --color-ink-2: oklch(34% 0.025 90); --color-muted: oklch(45% 0.025 100); --color-rule: oklch(88% 0.025 115);
+  /* haldi yellow is the one action colour */
+  --color-accent: oklch(86% 0.17 88); --color-accent-ink: oklch(23% 0.025 85); --color-accent-deep: oklch(68% 0.15 72); --color-accent-soft: oklch(95% 0.07 92); --color-focus: oklch(50% 0.19 255);
+  --color-green: oklch(50% 0.14 150); --color-green-soft: oklch(93% 0.07 145);
+  --color-water: oklch(57% 0.14 240); --color-water-soft: oklch(93.5% 0.04 235);
+  --color-tomato: oklch(56% 0.19 30); --color-tomato-soft: oklch(94% 0.045 35);
+  --color-bark: oklch(48% 0.09 55); --color-bark-soft: oklch(93% 0.04 70);
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.14 150);
+  /* the soil under the page; app.js sets these from the farm's soil type */
+  --soil-1: oklch(40% 0.045 50); --soil-2: oklch(31% 0.035 50); --soil-3: oklch(25% 0.025 50); --color-on-soil: oklch(97% 0.015 90); --color-on-soil-2: oklch(87% 0.03 85);
+  /* Ek Type's Baloo and Mukta: one voice in Latin, Devanagari and Gujarati */
+  --font-display: "Baloo 2", "Baloo Bhai 2", "Arial Rounded MT Bold", sans-serif;
+  --font-body: "Mukta", "Mukta Vaani", system-ui, sans-serif;
+  --font-outlier: ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radius-card: 22px; --radius-entry: 22px; --radius-pill: 14px; --radius-chip: 9px; --rule-hair: 1px;
+  --color-cast: oklch(20% 0.03 250 / 0.22);
+  --shadow-card: 0 10px 30px -14px oklch(15% 0.02 60 / 0.5);
+  --tracking-display: -0.015em; --display-weight: 700;
+}
+@property --sky-a { syntax: "<color>"; inherits: true; initial-value: skyblue; }
+@property --sky-b { syntax: "<color>"; inherits: true; initial-value: aliceblue; }

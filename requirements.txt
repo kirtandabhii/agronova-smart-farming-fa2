@@ -1,0 +1,7 @@
+# Krishi Mitra (FA-2): what Streamlit Community Cloud installs.
+streamlit>=1.60,<2      # the web app; the interface is a custom component (st.components.v2)
+google-genai>=3.0,<4    # Gemini API. Replaces google-generativeai, which Google no longer supports (see README)
+requests>=2.31          # Open-Meteo weather, rain and soil-moisture data
+pandas>=2.0             # pilot log statistics
+matplotlib>=3.8         # validation charts (scripts/make_docs.py)
+pydantic>=2.0           # the JSON shape Gemini must answer in

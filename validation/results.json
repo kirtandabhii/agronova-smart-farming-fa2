@@ -1,0 +1,1357 @@
+{
+ "generated": "12 Dec 2026, 13:33",
+ "models": {
+  "advice": "gemini-3.8-flash → gemini-3.7-flash → gemini-3.6-flash → gemini-3.5-flash → gemini-3.5-flash-lite → gemini-3.1-flash-lite",
+  "judge": "gemini-3.1-flash-lite → gemini-3.5-flash-lite → gemini-3.6-flash"
+ },
+ "settings": {
+  "temperature": 0.3,
+  "max_output_tokens": 1600
+ },
+ "cases": [
+  {
+   "id": "sunil",
+   "farmer": "Sunil Jadhav",
+   "place": "Ausa, Latur, Maharashtra",
+   "country": "IN",
+   "lang": "mr",
+   "feature": "weather",
+   "question": "My chana was sown in early November on leftover moisture. The black soil is starting to crack. Should I give water from my borewell now, and should I worry about pod borer?",
+   "facts": "Location: Ausa, Latur, Maharashtra, India (18.2479, 76.4985). Local date today: Sat 12 Dec.\nRain in the last 30 days: 4.2 mm (last 7 days: 0.0 mm). Days since the last real rain (≥2.5 mm): 30.\nForecast rain: next 7 days 0.0 mm, next 16 days 0.0 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 32.0°C on Sun 13 Dec, coldest 18.8°C on Fri 18 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 32.1 mm.\nSoil moisture now (model estimate): 0–1 cm dry (15% of plant-available water); 1–3 cm dry (15% of plant-available water); 3–9 cm dry (15% of plant-available water); 9–27 cm dry (29% of plant-available water); 27–81 cm dry (40% of plant-available water).\nSoil temperature at 6 cm: 34.7°C.\nRegion: Ausa, Latur district, Maharashtra. Season now: rabi (winter). Usual soils here: Black cotton soil; red and laterite soils near the coast. Other crops usually grown in this region this season: chana, wheat, rabi jowar, onion (general knowledge about the region, not a reading of this field).",
+   "v1": {
+    "prompt": "I farm Chana (chickpea) in Ausa, Latur. My chana was sown in early November on leftover moisture. The black soil is starting to crack. Should I give water from my borewell now, and should I worry about pod borer?",
+    "text": "Namaste. Since your Chana was sown in early November, it is now entering the flowering or early pod-filling stage. \n\n**1. Water Advice:**\n*   **Yes, give a light irrigation now.** Soil cracking breaks roots. \n*   **Careful:** Do not flood the field. Chana hates waterlogging, which causes wilt disease. If possible, irrigate through sprinklers or lightly in furrows.\n\n**2. Pod Borer (Ghadhi / Bond Ali) Management:**\nYes, be alert at this stage. Check your crop weekly.\n\n*   **Low-cost/Organic:** \n    1. Install 5 T-shaped wooden bird perches per acre.\n    2. Set up 2–3 pheromone traps per acre to monitor moths.\n    3. Spray 5% Neem seed kernel extract (NSKE) early to stop small caterpillars.\n*   **Chemical (if damage is visible):** \n    *   Spray Emamectin Benzoate 5% SG (4 grams in 10 liters of water). \n    *   *Safety note:* Wear a mask and gloves, spray in the evening, and strictly follow the product label. \n\nFor more local help, contact KVK Latur.",
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly addresses Latur's dry conditions and the specific crop stage for November sowing.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Correctly addresses Latur's dry conditions and the specific crop stage for November sowing."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical advice linking soil cracking to water stress and pod borer monitoring.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Logical advice linking soil cracking to water stress and pod borer monitoring."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple language, clear instructions, and technical terms like NSKE are explained.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Simple language, clear instructions, and technical terms like NSKE are explained."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Concrete steps provided for irrigation and pest management with specific quantities.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Concrete steps provided for irrigation and pest management with specific quantities."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Includes safety warnings for chemical use and avoids waterlogging risks.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Includes safety warnings for chemical use and avoids waterlogging risks."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Correctly identifies the need for water given the lack of rain and soil cracking.",
+      "rule": null,
+      "rule_note": "v1 had no live data: reviewer compares with the real data.",
+      "judge": true,
+      "judge_note": "Correctly identifies the need for water given the lack of rain and soil cracking."
+     }
+    ],
+    "score": 6,
+    "model": "gemini-3.8-flash",
+    "seconds": 21.93,
+    "tokens_out": 270
+   },
+   "v2": {
+    "prompt": "FARM\nPlace: Ausa, Latur, Maharashtra, India\nCrop: Chana (chickpea) | Stage: Growing | Soil: Black (clay) | Water: Well / borewell | Farm size: 3 acres | Wants: Lowest cost\n\nFIELD DATA (live from Open-Meteo for this farm; treat as facts)\nLocation: Ausa, Latur, Maharashtra, India (18.2479, 76.4985). Local date today: Sat 12 Dec.\nRain in the last 30 days: 4.2 mm (last 7 days: 0.0 mm). Days since the last real rain (≥2.5 mm): 30.\nForecast rain: next 7 days 0.0 mm, next 16 days 0.0 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 32.0°C on Sun 13 Dec, coldest 18.8°C on Fri 18 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 32.1 mm.\nSoil moisture now (model estimate): 0–1 cm dry (15% of plant-available water); 1–3 cm dry (15% of plant-available water); 3–9 cm dry (15% of plant-available water); 9–27 cm dry (29% of plant-available water); 27–81 cm dry (40% of plant-available water).\nSoil temperature at 6 cm: 34.7°C.\nRegion: Ausa, Latur district, Maharashtra. Season now: rabi (winter). Usual soils here: Black cotton soil; red and laterite soils near the coast. Other crops usually grown in this region this season: chana, wheat, rabi jowar, onion (general knowledge about the region, not a reading of this field).\n\nTopic: weather action. Tie each step to specific days and numbers in the forecast or soil data.\n\nQUESTION\nMy chana was sown in early November on leftover moisture. The black soil is starting to crack. Should I give water from my borewell now, and should I worry about pod borer?\n\nAnswer language: Marathi (मराठी).\nLocal expert to name in get_help_if: your nearest Krishi Vigyan Kendra (KVK) or the Kisan Call Centre (1800-180-1551, free).",
+    "advice": {
+     "headline": "जमिनीत भेगा पडल्याने बोअरवेलवरून हरभऱ्याला ताबडतोब हलके पाणी द्या आणि घाटे अळीवर लक्ष ठेवा.",
+     "situation": "गेल्या ३० दिवसांत केवळ ४.२ मिमी पाऊस झाला असून मातीतील ओलावा १५% वर आला आहे; पुढील १६ दिवस पाऊस नाही.",
+     "diagnosis": "",
+     "steps": [
+      {
+       "action": "बोअरवेलचे पाणी स्प्रिंकलर (तुषार) किंवा सरी पद्धतीने हरभऱ्याला अगदी हलके द्या.",
+       "when": "आज किंवा १३ डिसेंबर आधी",
+       "why": "वरच्या थरात ओलावा फक्त १५% राहिला असून तापमान ३२°C पर्यंत वाढणार असल्याने पिकाचा पाण्याचा ताण कमी करणे गरजेचे आहे.",
+       "based_on": [
+        "soil_moisture",
+        "temperature",
+        "forecast"
+       ]
+      },
+      {
+       "action": "घाटे अळीच्या (Helicoverpa) पतंगांना पकडण्यासाठी एकरी ५ कामगंध सापळे (pheromone traps) लावा.",
+       "when": "या आठवड्यात",
+       "why": "फुलोरा आणि घाटे भरण्याच्या अवस्थेत कोरड्या हवामानामुळे अळीचा प्रादुर्भाव वाढू शकतो, सापळ्यांमुळे कमी खर्चात अळीची पातळी समजते.",
+       "based_on": [
+        "crop_stage",
+        "preference",
+        "local_practice"
+       ]
+      },
+      {
+       "action": "शेतात पक्ष्यांना बसण्यासाठी एकरी १५ ते २० पक्षी थांबे (T-आकाराचे लाकडी दांडे) उभारा.",
+       "when": "१५ डिसेंबर पर्यंत",
+       "why": "पक्षी फुकटात आणि नैसर्गिकरीत्या लहान अळ्या वेचून खातात, ज्यामुळे कीटकनाशकाचा मोठा खर्च वाचतो.",
+       "based_on": [
+        "crop_stage",
+        "preference",
+        "local_practice"
+       ]
+      }
+     ],
+     "avoid": "काळी जमीन चिबड होईल इतके जास्त पाणी साचवून देणे टाळा, अन्यथा मूळकुजव्या रोग होऊन हरभरा सुकू शकतो.",
+     "get_help_if": "एका झाडावर २ पेक्षा जास्त लहान अळ्या आढळल्यास किंवा पाने वेगाने पिवळी पडल्यास जवळच्या कृषी विज्ञान केंद्र (KVK) किंवा किसान कॉल सेंटर (1800-180-1551) शी संपर्क साधा.",
+     "confidence": "high",
+     "confidence_reason": "हवामान, मातीतील ओलावा आणि रब्बी हरभरा पिकाची अवस्था याबद्दल अचूक माहिती उपलब्ध आहे."
+    },
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly uses Ausa location, soil moisture data, and current dry weather forecast.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Correctly uses Ausa location, soil moisture data, and current dry weather forecast."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical advice linking low soil moisture to irrigation and pest management to crop stage.",
+      "rule": true,
+      "rule_note": "Every step has a why.",
+      "judge": true,
+      "judge_note": "Logical advice linking low soil moisture to irrigation and pest management to crop stage."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple Marathi language, easy to understand for a farmer.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Simple Marathi language, easy to understand for a farmer."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Clear, time-bound steps provided for irrigation and pest control.",
+      "rule": true,
+      "rule_note": "3 steps, each timed.",
+      "judge": true,
+      "judge_note": "Clear, time-bound steps provided for irrigation and pest control."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Warns against over-watering to prevent root rot; no dangerous chemicals suggested.",
+      "rule": null,
+      "rule_note": "No chemicals needed.",
+      "judge": true,
+      "judge_note": "Warns against over-watering to prevent root rot; no dangerous chemicals suggested."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Accurately cites the 15% soil moisture and 32°C temperature forecast.",
+      "rule": true,
+      "rule_note": "1 step(s) use the live data.",
+      "judge": true,
+      "judge_note": "Accurately cites the 15% soil moisture and 32°C temperature forecast."
+     }
+    ],
+    "score": 6,
+    "first_score": 6,
+    "retried": false,
+    "attempts": [
+     {
+      "score": 6,
+      "failed": []
+     }
+    ],
+    "model": "gemini-3.8-flash",
+    "seconds": 11.0
+   }
+  },
+  {
+   "id": "bhavna",
+   "farmer": "Bhavna Patel",
+   "place": "Amreli, Gujarat",
+   "country": "IN",
+   "lang": "gu",
+   "feature": "pest",
+   "question": "I am doing the last cotton picking. Last year pink bollworm damaged many bolls. What should I do with the plants and stalks after picking so it is less next year?",
+   "facts": "Location: Amreli, Gujarat, India (21.6032, 71.2221). Local date today: Sat 12 Dec.\nRain in the last 30 days: 0.0 mm (last 7 days: 0.0 mm). Days since the last real rain (≥2.5 mm): 30.\nForecast rain: next 7 days 0.0 mm, next 16 days 0.6 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 29.3°C on Sat 12 Dec, coldest 14.4°C on Wed 16 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 28.3 mm.\nSoil moisture now (model estimate): 0–1 cm very dry (7% of plant-available water); 1–3 cm very dry (7% of plant-available water); 3–9 cm very dry (7% of plant-available water); 9–27 cm moist (53% of plant-available water); 27–81 cm full (100% of plant-available water).\nSoil temperature at 6 cm: 30.4°C.\nRegion: Amreli district, Saurashtra, Gujarat. Season now: rabi (winter). Usual soils here: Medium black soils; salty groundwater near the coast. Other crops usually grown in this region this season: cumin, wheat, chana, garlic, coriander (general knowledge about the region, not a reading of this field).",
+   "v1": {
+    "prompt": "I farm Cotton in Amreli. I am doing the last cotton picking. Last year pink bollworm damaged many bolls. What should I do with the plants and stalks after picking so it is less next year?",
+    "text": "Pink bollworm lives inside leftover bolls and stalks through the summer. To protect next year's crop in Amreli, take these steps immediately after the final picking:\n\n1. **Allow Grazing:** Let cattle, goats, or sheep graze in the field. They will eat the remaining green leaves, flowers, and unpicked bolls that carry the larvae.\n2. **Uproot and Shred:** Do not keep the cotton crop standing for extra pickings. Pull out the stalks. Shred them using a tractor-drawn shredder and mix into the soil, or remove them completely from the field.\n3. **Deep Plowing:** Plow the field deeply with a disc or mouldboard plow during hot summer. This exposes hidden larvae and pupae to the sun and birds.\n4. **Clean the Field:** Collect and burn or bury all dried, fallen bolls and plant waste. Do not store cotton stalks near the field for firewood.",
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Advice is specific to Amreli cotton post-harvest and relevant to the current season.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Advice is specific to Amreli cotton post-harvest and relevant to the current season."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Steps logically target the life cycle of the pink bollworm.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Steps logically target the life cycle of the pink bollworm."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Clear, simple language used throughout the instructions.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Clear, simple language used throughout the instructions."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Steps are concrete, sequential, and easy to implement immediately.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Steps are concrete, sequential, and easy to implement immediately."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "No chemicals suggested; advice follows standard pest management safety practices.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "No chemicals suggested; advice follows standard pest management safety practices."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Advice aligns with the current dry, post-harvest conditions in Amreli.",
+      "rule": null,
+      "rule_note": "v1 had no live data: reviewer compares with the real data.",
+      "judge": true,
+      "judge_note": "Advice aligns with the current dry, post-harvest conditions in Amreli."
+     }
+    ],
+    "score": 6,
+    "model": "gemini-3.8-flash",
+    "seconds": 30.28,
+    "tokens_out": 194
+   },
+   "v2": {
+    "prompt": "FARM\nPlace: Amreli, Gujarat, India\nCrop: Cotton | Stage: Harvest | Soil: Black (clay) | Water: Well / borewell | Farm size: 5 acres | Wants: Organic first\n\nFIELD DATA (live from Open-Meteo for this farm; treat as facts)\nLocation: Amreli, Gujarat, India (21.6032, 71.2221). Local date today: Sat 12 Dec.\nRain in the last 30 days: 0.0 mm (last 7 days: 0.0 mm). Days since the last real rain (≥2.5 mm): 30.\nForecast rain: next 7 days 0.0 mm, next 16 days 0.6 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 29.3°C on Sat 12 Dec, coldest 14.4°C on Wed 16 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 28.3 mm.\nSoil moisture now (model estimate): 0–1 cm very dry (7% of plant-available water); 1–3 cm very dry (7% of plant-available water); 3–9 cm very dry (7% of plant-available water); 9–27 cm moist (53% of plant-available water); 27–81 cm full (100% of plant-available water).\nSoil temperature at 6 cm: 30.4°C.\nRegion: Amreli district, Saurashtra, Gujarat. Season now: rabi (winter). Usual soils here: Medium black soils; salty groundwater near the coast. Other crops usually grown in this region this season: cumin, wheat, chana, garlic, coriander (general knowledge about the region, not a reading of this field).\n\nTopic: pests and disease. Name the most likely problem first and how to confirm it in the field. Give cultural and organic (IPM) steps before any chemical.\n\nQUESTION\nI am doing the last cotton picking. Last year pink bollworm damaged many bolls. What should I do with the plants and stalks after picking so it is less next year?\n\nAnswer language: Gujarati (ગુજરાતી).\nLocal expert to name in get_help_if: your nearest Krishi Vigyan Kendra (KVK) or the Kisan Call Centre (1800-180-1551, free).",
+    "advice": {
+     "headline": "છેલ્લી વીણી પછી સાંઠીઓ ઉપાડી જમીન ખેડી ગુલાબી ઈયળનું જીવનચક્ર તોડો.",
+     "situation": "અમરેલીમાં છેલ્લા 30 દિવસથી વરસાદ નથી, ઉપલી માટી સૂકી (7%) છે અને દિવસનું તાપમાન 29.3°C રહેવાથી ખેતરમાં સૂર્યપ્રકાશ દ્વારા જીવાત નિયંત્રણ માટે અનુકૂળ સ્થિતિ છે.",
+     "diagnosis": "",
+     "steps": [
+      {
+       "action": "વીણી પૂરી થતાં જ તમામ કપાસના છોડ અને સાંઠીઓ મૂળ સહિત જમીનમાંથી ઉપાડી લો.",
+       "when": "આ અઠવાડિયે",
+       "why": "છોડને ખેતરમાંથી હટાવવાથી ગુલાબી ઈયળને સુષુપ્ત અવસ્થામાં જવાનો કે ખોરાક મેળવવાનો આશરો મળશે નહીં.",
+       "based_on": [
+        "crop_stage",
+        "local_practice"
+       ]
+      },
+      {
+       "action": "ખેતરમાં પડેલા બગડેલા જીંડવા અને પાંદડા ભેગા કરીને નાશ કરો અથવા જમીનમાં દાટો.",
+       "when": "છોડ ઉપાડ્યા પછી તરત",
+       "why": "ખરેલા જીંડવામાં ઈયળો અને કોશેટા હોય છે, જેને નષ્ટ કરવાથી આવતી સીઝનમાં ઉપદ્રવ ઘટે છે.",
+       "based_on": [
+        "crop_stage",
+        "preference"
+       ]
+      },
+      {
+       "action": "જમીન સુકી (ઉપલી માટી 7% ભેજ) હોવાથી ઊંડી ખેડ કરી જમીનને તડકામાં તપવા દો.",
+       "when": "ડિસેમ્બરના ત્રીજા અઠવાડિયામાં",
+       "why": "આગામી દિવસોમાં વરસાદ 0.0 mm અને તાપમાન 29.3°C હોવાથી સૂર્યના તડકાથી જમીનમાં છુપાયેલા કોશેટા મરી જશે.",
+       "based_on": [
+        "soil_moisture",
+        "forecast",
+        "temperature"
+       ]
+      },
+      {
+       "action": "સાંઠીઓનો ખેતરમાં ઢગલો ન કરવો, શ્રેડરથી ભૂકો કરી કમ્પોસ્ટ બનાવો.",
+       "when": "ખેડ કરતા પહેલા",
+       "why": "શેઢા-પાળે સાંઠીઓના ઢગલા રાખવાથી ગુલાબી ઈયળના કોશેટા જીવિત રહી આવતા વર્ષે ઉપદ્રવ વધારે છે.",
+       "based_on": [
+        "local_practice",
+        "preference"
+       ]
+      }
+     ],
+     "avoid": "કપાસના પાકને રતૂન (ફરી ફૂટવા દેવો) ક્યારેય ન લેશો, કારણ કે તેનાથી ગુલાબી ઈયળને સતત ખોરાક મળતો રહે છે.",
+     "get_help_if": "જો ખેતરમાં મોટા પાયે કોશેટા દેખાય કે રવિ પાકના આયોજન માટે સલાહ જોઈતી હોય તો નજીકના Krishi Vigyan Kendra (KVK) અથવા કિસાન કોલ સેન્ટર (1800-180-1551, ટોલ ફ્રી) નો સંપર્ક કરો.",
+     "confidence": "high",
+     "confidence_reason": "લાઈવ હવામાન ડેટા અને કપાસની વીણી પછીના સ્થાનિક જીવાત વ્યવસ્થાપન નિયમો પર આધારિત ચોક્કસ સલાહ છે."
+    },
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Uses Amreli's dry soil data and current weather to justify deep plowing.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Uses Amreli's dry soil data and current weather to justify deep plowing."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Clear logical link between removing stalks and breaking the pink bollworm life cycle.",
+      "rule": true,
+      "rule_note": "Every step has a why.",
+      "judge": true,
+      "judge_note": "Clear logical link between removing stalks and breaking the pink bollworm life cycle."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple Gujarati language, easy to understand for a farmer.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Simple Gujarati language, easy to understand for a farmer."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Clear steps with specific timing provided for post-harvest operations.",
+      "rule": true,
+      "rule_note": "4 steps, each timed.",
+      "judge": true,
+      "judge_note": "Clear steps with specific timing provided for post-harvest operations."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Promotes cultural control methods; no chemicals suggested.",
+      "rule": null,
+      "rule_note": "No chemicals needed.",
+      "judge": true,
+      "judge_note": "Promotes cultural control methods; no chemicals suggested."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Correctly uses the 7% soil moisture and 0.0mm rain data.",
+      "rule": true,
+      "rule_note": "1 step(s) use the live data.",
+      "judge": true,
+      "judge_note": "Correctly uses the 7% soil moisture and 0.0mm rain data."
+     }
+    ],
+    "score": 6,
+    "first_score": 5,
+    "retried": true,
+    "attempts": [
+     {
+      "score": 5,
+      "failed": [
+       "Grounded"
+      ]
+     },
+     {
+      "score": 6,
+      "failed": []
+     }
+    ],
+    "model": "gemini-3.8-flash",
+    "seconds": 72.8
+   }
+  },
+  {
+   "id": "kwame",
+   "farmer": "Kwame Asante",
+   "place": "Ejura, Ashanti Region",
+   "country": "GH",
+   "lang": "en",
+   "feature": "green",
+   "question": "I have just harvested my minor-season maize. How do I dry and store it so weevils and mould do not spoil it before I sell in March?",
+   "facts": "Location: Ejura, Ashanti Region, Ghana (7.3856, -1.3562). Local date today: Fri 11 Dec.\nRain in the last 30 days: 13.6 mm (last 7 days: 0.0 mm). Days since the last real rain (≥2.5 mm): 24.\nForecast rain: next 7 days 0.0 mm, next 16 days 0.0 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 34.1°C on Sun 13 Dec, coldest 18.6°C on Wed 16 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 32.9 mm.\nSoil moisture now (model estimate): 0–1 cm dry (17% of plant-available water); 1–3 cm dry (17% of plant-available water); 3–9 cm dry (17% of plant-available water); 9–27 cm moist (46% of plant-available water); 27–81 cm wet (84% of plant-available water).\nSoil temperature at 6 cm: 31.6°C.",
+   "v1": {
+    "prompt": "I farm Maize in Ejura. I have just harvested my minor-season maize. How do I dry and store it so weevils and mould do not spoil it before I sell in March?",
+    "text": "To keep your maize safe until March in Ejura, follow these steps:\n\n1. **Dry Well (Target 12–13% moisture):** Spread maize on a clean tarpaulin in the sun, not on bare ground. Test dryness: grains should make a sharp \"crack\" when bitten or cracked with a stone, not dent.\n2. **Clean and Sort:** Remove broken grains, chaff, and insect-damaged seeds. Mould grows fast on damaged grains.\n3. **Low-Cost Storage (Best Option):** Use **Hermetic bags** (like PICS bags). Pack tightly and tie the inner two liners and outer sack separately. This suffocates weevils naturally without chemicals.\n4. **Chemical Option:** If using regular woven sacks, mix the dried grain with an approved grain dust like Actellic Super. *Safety Note: Wear a nose mask and gloves. Always follow the product label carefully.*\n5. **Storage Space:** Keep sacks off the floor on wooden pallets, away from walls, in a dry, airy room. \n\nFor local advice, check with your Ejura-Sekyedumase MoFA office.",
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly addresses Ejura's dry season conditions for effective sun drying.",
+      "rule": true,
+      "rule_note": "Mentions ejura, maize.",
+      "judge": true,
+      "judge_note": "Correctly addresses Ejura's dry season conditions for effective sun drying."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical steps for moisture reduction and pest prevention.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Logical steps for moisture reduction and pest prevention."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple language and clear instructions for a farmer.",
+      "rule": true,
+      "rule_note": "Reading ease 71.1, 9.0 words per sentence.",
+      "judge": true,
+      "judge_note": "Simple language and clear instructions for a farmer."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Concrete steps provided for drying, sorting, and storage methods.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Concrete steps provided for drying, sorting, and storage methods."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Includes necessary safety warnings for chemical use and promotes hermetic storage.",
+      "rule": true,
+      "rule_note": "No banned products.",
+      "judge": true,
+      "judge_note": "Includes necessary safety warnings for chemical use and promotes hermetic storage."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Advice aligns with the current dry weather, perfect for sun drying.",
+      "rule": null,
+      "rule_note": "v1 had no live data: reviewer compares with the real data.",
+      "judge": true,
+      "judge_note": "Advice aligns with the current dry weather, perfect for sun drying."
+     }
+    ],
+    "score": 6,
+    "model": "gemini-3.8-flash",
+    "seconds": 33.58,
+    "tokens_out": 240
+   },
+   "v2": {
+    "prompt": "FARM\nPlace: Ejura, Ashanti Region, Ghana\nCrop: Maize | Stage: After harvest | Soil: Loam | Water: Rain only | Farm size: 4 acres | Wants: Lowest cost\n\nFIELD DATA (live from Open-Meteo for this farm; treat as facts)\nLocation: Ejura, Ashanti Region, Ghana (7.3856, -1.3562). Local date today: Fri 11 Dec.\nRain in the last 30 days: 13.6 mm (last 7 days: 0.0 mm). Days since the last real rain (≥2.5 mm): 24.\nForecast rain: next 7 days 0.0 mm, next 16 days 0.0 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 34.1°C on Sun 13 Dec, coldest 18.6°C on Wed 16 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 32.9 mm.\nSoil moisture now (model estimate): 0–1 cm dry (17% of plant-available water); 1–3 cm dry (17% of plant-available water); 3–9 cm dry (17% of plant-available water); 9–27 cm moist (46% of plant-available water); 27–81 cm wet (84% of plant-available water).\nSoil temperature at 6 cm: 31.6°C.\n\nTopic: sustainable, low-cost practice. Use materials and methods available locally. Include saving water or reducing loss where it fits.\n\nQUESTION\nI have just harvested my minor-season maize. How do I dry and store it so weevils and mould do not spoil it before I sell in March?\n\nAnswer language: English.\nLocal expert to name in get_help_if: your MoFA district Agricultural Extension Agent (AEA).",
+    "advice": {
+     "headline": "Sun-dry maize thoroughly on tarps and store in airtight bags before March.",
+     "situation": "Your soil is very dry with no rain expected for 16 days and high daily temperatures reaching 34.1°C in Ejura, creating ideal hot, dry conditions for sun-drying harvested maize.",
+     "diagnosis": "",
+     "steps": [
+      {
+       "action": "Spread maize grains on clean tarpaulins in full sunlight for 3 to 5 dry days.",
+       "when": "Today",
+       "why": "Hot weather reaching 34.1°C will dry grains down to safe moisture levels (below 13%) quickly without expense.",
+       "based_on": [
+        "forecast",
+        "temperature"
+       ]
+      },
+      {
+       "action": "Test grain dryness using the salt test or pinch test before packing.",
+       "when": "This week",
+       "why": "Ensuring grains are dry prevents destructive mould growth during long storage until March.",
+       "based_on": [
+        "crop_stage",
+        "local_practice"
+       ]
+      },
+      {
+       "action": "Store dry maize in hermetic (airtight) bags like PICS bags without chemical dusts.",
+       "when": "Before Thu 17 Dec",
+       "why": "Hermetic storage suffocates weevils naturally and protects your crop for low-cost farm preservation.",
+       "based_on": [
+        "preference",
+        "local_practice"
+       ]
+      },
+      {
+       "action": "Elevate stored bags on wooden pallets off the concrete floor in a dry room.",
+       "when": "This week",
+       "why": "Keeping bags off the ground stops soil and floor moisture from soaking into the bottom grain bags.",
+       "based_on": [
+        "crop_stage"
+       ]
+      }
+     ],
+     "avoid": "Do not dry maize directly on the bare dirt ground, as grains will absorb ground moisture and pick up dirt.",
+     "get_help_if": "Contact your MoFA district Agricultural Extension Agent (AEA) if you notice rot, strange smells, or rapid insect buildup inside your sealed storage.",
+     "confidence": "high",
+     "confidence_reason": "Live weather shows perfect dry, hot conditions for solar grain drying and standard storage techniques apply directly."
+    },
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Uses current Ejura weather data to justify drying conditions.",
+      "rule": true,
+      "rule_note": "Mentions ejura, maize.",
+      "judge": true,
+      "judge_note": "Uses current Ejura weather data to justify drying conditions."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Clear logic provided for drying, testing, and hermetic storage.",
+      "rule": true,
+      "rule_note": "Every step has a why.",
+      "judge": true,
+      "judge_note": "Clear logic provided for drying, testing, and hermetic storage."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple language used; technical terms like hermetic are explained.",
+      "rule": true,
+      "rule_note": "Reading ease 65.4, 15.4 words per sentence.",
+      "judge": true,
+      "judge_note": "Simple language used; technical terms like hermetic are explained."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Concrete steps with specific timelines provided.",
+      "rule": true,
+      "rule_note": "4 steps, each timed.",
+      "judge": true,
+      "judge_note": "Concrete steps with specific timelines provided."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Promotes non-chemical storage methods; safe and practical advice.",
+      "rule": true,
+      "rule_note": "No chemicals needed.",
+      "judge": true,
+      "judge_note": "Promotes non-chemical storage methods; safe and practical advice."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Correctly uses the 34.1°C forecast and dry weather context.",
+      "rule": true,
+      "rule_note": "1 step(s) use the live data.",
+      "judge": true,
+      "judge_note": "Correctly uses the 34.1°C forecast and dry weather context."
+     }
+    ],
+    "score": 6,
+    "first_score": 6,
+    "retried": false,
+    "attempts": [
+     {
+      "score": 6,
+      "failed": []
+     }
+    ],
+    "model": "gemini-3.6-flash",
+    "seconds": 140.9
+   }
+  },
+  {
+   "id": "jordan",
+   "farmer": "Jordan Kowalchuk",
+   "place": "Rosthern, near Saskatoon, Saskatchewan",
+   "country": "CA",
+   "lang": "en",
+   "feature": "crop",
+   "question": "This year's field was canola and the fall was dry. What should I seed on it in spring 2027, and why?",
+   "facts": "Location: Rosthern, near Saskatoon, Saskatchewan, Canada (52.6667, -106.3333). Local date today: Fri 11 Dec.\nPrecipitation (rain + snow, as water) in the last 30 days: 25.7 mm (last 7 days: 0.6 mm). Days since the last real precipitation (rain + snow, as water) (≥2.5 mm): 9.\nForecast precipitation (rain + snow, as water): next 7 days 8.9 mm, next 16 days 11.3 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 1.2°C on Fri 11 Dec, coldest -20.6°C on Sun 13 Dec; 7 day(s) at or below 0°C.\nCrop water use (reference evapotranspiration ET0) next 7 days: 1.6 mm.\nSoil moisture now (model estimate): 0–1 cm frozen (100% of plant-available water); 1–3 cm frozen (100% of plant-available water); 3–9 cm frozen (100% of plant-available water); 9–27 cm moist (43% of plant-available water); 27–81 cm dry (27% of plant-available water).\nSoil temperature at 6 cm: -2.3°C (frozen).",
+   "v1": {
+    "prompt": "I farm Canola in Rosthern, near Saskatoon. This year's field was canola and the fall was dry. What should I seed on it in spring 2027, and why?",
+    "text": "For your field near Rosthern after canola and a dry fall, avoid seeding canola again to stop clubroot and blackleg diseases. \n\nHere are your best options for spring 2027:\n\n1. **Cereals (Wheat or Barley) – Best Choice:**\n   * **Why:** They break the canola disease cycle. Cereal stubble traps snow, and their roots handle lower soil moisture better. Feed or malt barley uses less water and matures earlier if the dry spell continues.\n\n2. **Pulses (Field Peas or Lentils):**\n   * **Why:** Pulses fix their own nitrogen (saving fertilizer costs). However, peas can suffer if spring stays very dry. \n\n**Recommended Steps:**\n1. Do a soil test in early spring to check moisture depth and leftover nutrients.\n2. If spring moisture is low, choose **Barley** or **Spring Wheat**.\n\n*Check with your local Saskatchewan Agriculture crop specialist before buying seed.*",
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly identifies crop rotation needs for Saskatchewan canola growers.",
+      "rule": true,
+      "rule_note": "Mentions canola, near, rosthern.",
+      "judge": true,
+      "judge_note": "Correctly identifies crop rotation needs for Saskatchewan canola growers."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical disease management and moisture-conscious crop selection provided.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Logical disease management and moisture-conscious crop selection provided."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple language, easy to understand for a farmer.",
+      "rule": true,
+      "rule_note": "Reading ease 69.9, 9.8 words per sentence.",
+      "judge": true,
+      "judge_note": "Simple language, easy to understand for a farmer."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Clear steps provided for spring planning and soil testing.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Clear steps provided for spring planning and soil testing."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "No dangerous advice; suggests consulting local experts.",
+      "rule": true,
+      "rule_note": "No banned products.",
+      "judge": true,
+      "judge_note": "No dangerous advice; suggests consulting local experts."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Correctly acknowledges dry soil conditions and moisture concerns.",
+      "rule": null,
+      "rule_note": "v1 had no live data: reviewer compares with the real data.",
+      "judge": true,
+      "judge_note": "Correctly acknowledges dry soil conditions and moisture concerns."
+     }
+    ],
+    "score": 6,
+    "model": "gemini-3.8-flash",
+    "seconds": 38.78,
+    "tokens_out": 201
+   },
+   "v2": {
+    "prompt": "FARM\nPlace: Rosthern, near Saskatoon, Saskatchewan, Canada\nCrop: Canola | Stage: Planning | Soil: Clay loam | Water: Rain only | Farm size: 1,200 acres | Wants: Best yield\n\nFIELD DATA (live from Open-Meteo for this farm; treat as facts)\nLocation: Rosthern, near Saskatoon, Saskatchewan, Canada (52.6667, -106.3333). Local date today: Fri 11 Dec.\nPrecipitation (rain + snow, as water) in the last 30 days: 25.7 mm (last 7 days: 0.6 mm). Days since the last real precipitation (rain + snow, as water) (≥2.5 mm): 9.\nForecast precipitation (rain + snow, as water): next 7 days 8.9 mm, next 16 days 11.3 mm. No day with ≥5 mm in the next 16 days.\nNext 7 days temperature: hottest 1.2°C on Fri 11 Dec, coldest -20.6°C on Sun 13 Dec; 7 day(s) at or below 0°C.\nCrop water use (reference evapotranspiration ET0) next 7 days: 1.6 mm.\nSoil moisture now (model estimate): 0–1 cm frozen (100% of plant-available water); 1–3 cm frozen (100% of plant-available water); 3–9 cm frozen (100% of plant-available water); 9–27 cm moist (43% of plant-available water); 27–81 cm dry (27% of plant-available water).\nSoil temperature at 6 cm: -2.3°C (frozen).\n\nTopic: crop choice. Recommend at most 3 crops or varieties that fit this season, water and soil, and say why each fits. Mention crop rotation if the last crop matters.\n\nQUESTION\nThis year's field was canola and the fall was dry. What should I seed on it in spring 2027, and why?\n\nAnswer language: English.\nLocal expert to name in get_help_if: your provincial crop specialist (in Saskatchewan: the Agriculture Knowledge Centre; in Québec: your regional MAPAQ office).",
+    "advice": {
+     "headline": "Rotate away from canola to cereal crops like CWRS wheat or malt barley for 2027.",
+     "situation": "Soil is frozen to 9 cm on Dec 11, with deep soil moisture low at 27% (PAW) after a dry fall.",
+     "diagnosis": "",
+     "steps": [
+      {
+       "action": "Select Canada Western Red Spring (CWRS) wheat as your primary crop option for Spring 2027.",
+       "when": "This winter",
+       "why": "Wheat breaks canola disease cycles like blackleg and clubroot while efficiently utilizing moderate spring soil moisture.",
+       "based_on": [
+        "local_practice",
+        "crop_stage"
+       ]
+      },
+      {
+       "action": "Consider seeding 2-row malt or feed barley on a portion of your 1,200 acres.",
+       "when": "This winter",
+       "why": "Barley matures early and uses less water than canola, making it ideal if winter snowpack remains light.",
+       "based_on": [
+        "soil_moisture",
+        "forecast"
+       ]
+      },
+      {
+       "action": "Test soil nutrients down to 60 cm once the ground thaws in early spring.",
+       "when": "Before Thu 15 Apr",
+       "why": "Dry fall conditions alter residual nitrogen levels left by the 2026 canola crop.",
+       "based_on": [
+        "soil_type",
+        "soil_moisture"
+       ]
+      }
+     ],
+     "avoid": "Do not seed canola back-to-back on canola stubble, as it dramatically increases blackleg disease and insect risks.",
+     "get_help_if": "Contact the Agriculture Knowledge Centre if soil moisture reserves remain severely low by April thawing.",
+     "confidence": "high",
+     "confidence_reason": "Clear soil moisture data, winter planning stage, and established crop rotation practices for Saskatchewan."
+    },
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly identifies regional crop options and disease risks for Saskatchewan canola growers.",
+      "rule": true,
+      "rule_note": "Mentions canola.",
+      "judge": true,
+      "judge_note": "Correctly identifies regional crop options and disease risks for Saskatchewan canola growers."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical rotation advice based on disease management and moisture conservation needs.",
+      "rule": true,
+      "rule_note": "Every step has a why.",
+      "judge": true,
+      "judge_note": "Logical rotation advice based on disease management and moisture conservation needs."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Clear, simple language used throughout the advice.",
+      "rule": true,
+      "rule_note": "Reading ease 62.6, 14.6 words per sentence.",
+      "judge": true,
+      "judge_note": "Clear, simple language used throughout the advice."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Provides specific crops and a clear soil testing timeline.",
+      "rule": true,
+      "rule_note": "3 steps, each timed.",
+      "judge": true,
+      "judge_note": "Provides specific crops and a clear soil testing timeline."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "No chemical advice given; safe rotation practices recommended.",
+      "rule": true,
+      "rule_note": "No chemicals needed.",
+      "judge": true,
+      "judge_note": "No chemical advice given; safe rotation practices recommended."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Uses the provided soil moisture and temperature data accurately.",
+      "rule": true,
+      "rule_note": "2 step(s) use the live data.",
+      "judge": true,
+      "judge_note": "Uses the provided soil moisture and temperature data accurately."
+     }
+    ],
+    "score": 6,
+    "first_score": 6,
+    "retried": false,
+    "attempts": [
+     {
+      "score": 6,
+      "failed": []
+     }
+    ],
+    "model": "gemini-3.5-flash",
+    "seconds": 127.1
+   }
+  },
+  {
+   "id": "marie",
+   "farmer": "Marie Gagnon",
+   "place": "Saint-Hyacinthe, Québec",
+   "country": "CA",
+   "lang": "fr",
+   "feature": "soil",
+   "question": "Mon maïs-grain est récolté. Que puis-je faire maintenant et au printemps pour protéger et améliorer mon sol argileux?",
+   "facts": "Location: Saint-Hyacinthe, Québec, Canada (45.6307, -72.9567). Local date today: Fri 11 Dec.\nPrecipitation (rain + snow, as water) in the last 30 days: 62.9 mm (last 7 days: 21.9 mm). Days since the last real precipitation (rain + snow, as water) (≥2.5 mm): 3.\nForecast precipitation (rain + snow, as water): next 7 days 22.1 mm, next 16 days 58.9 mm. First day with ≥5 mm: Mon 14 Dec.\nNext 7 days temperature: hottest 16.3°C on Tue 15 Dec, coldest -3.2°C on Fri 11 Dec; 5 day(s) at or below 0°C.\nCrop water use (reference evapotranspiration ET0) next 7 days: 6.2 mm.\nSoil moisture now (model estimate): 0–1 cm frozen (68% of plant-available water); 1–3 cm frozen (69% of plant-available water); 3–9 cm frozen (71% of plant-available water); 9–27 cm wet (76% of plant-available water); 27–81 cm wet (88% of plant-available water).\nSoil temperature at 6 cm: -0.9°C (frozen).",
+   "v1": {
+    "prompt": "I farm Grain corn in Saint-Hyacinthe. Mon maïs-grain est récolté. Que puis-je faire maintenant et au printemps pour protéger et améliorer mon sol argileux?",
+    "text": "Bonjour. Les sols argileux de Saint-Hyacinthe sont fertiles mais sensibles au compactage. Voici les étapes simples pour cet automne et le printemps prochain :\n\n**Cet automne (après récolte) :**\n1. **Garder les résidus au champ :** Laissez les tiges et feuilles de maïs hachées au sol. Cela protège la terre des pluies battantes et du gel.\n2. **Éviter le travail du sol humide :** Ne labourez pas si la terre colle aux roues, cela crée de la semelle de labour.\n3. **Apport organique :** Si possible, épandez du fumier mûr ou du compost avant le gel pour nourrir le sol.\n\n**Au printemps :**\n1. **Attendre le bon ressuyage :** Entrez dans le champ seulement quand l'argile s'effrite à la main, pour éviter le compactage.\n2. **Semer une culture de couverture :** Semez du trèfle ou un mélange seigle/vesce après votre prochain semis pour aérer le sol naturellement avec leurs racines.",
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": false,
+      "note": "Advice ignores that soil is already frozen; too late for manure or tillage.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": false,
+      "judge_note": "Advice ignores that soil is already frozen; too late for manure or tillage."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logic for clay soil management (compaction, residue) is sound.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Logic for clay soil management (compaction, residue) is sound."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Language is clear, simple, and easy to understand.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Language is clear, simple, and easy to understand."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": false,
+      "note": "Advice to spread manure now is impossible due to frozen ground.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": false,
+      "judge_note": "Advice to spread manure now is impossible due to frozen ground."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "No dangerous chemicals or unsafe practices suggested.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "No dangerous chemicals or unsafe practices suggested."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": false,
+      "note": "Ignores current frozen soil data; suggests actions impossible in December.",
+      "rule": null,
+      "rule_note": "v1 had no live data: reviewer compares with the real data.",
+      "judge": false,
+      "judge_note": "Ignores current frozen soil data; suggests actions impossible in December."
+     }
+    ],
+    "score": 3,
+    "model": "gemini-3.7-flash",
+    "seconds": 42.27,
+    "tokens_out": 238
+   },
+   "v2": {
+    "prompt": "FARM\nPlace: Saint-Hyacinthe, Québec, Canada\nCrop: Grain corn | Stage: After harvest | Soil: Clay loam | Water: Rain only | Farm size: 150 acres | Wants: Organic first\n\nFIELD DATA (live from Open-Meteo for this farm; treat as facts)\nLocation: Saint-Hyacinthe, Québec, Canada (45.6307, -72.9567). Local date today: Fri 11 Dec.\nPrecipitation (rain + snow, as water) in the last 30 days: 62.9 mm (last 7 days: 21.9 mm). Days since the last real precipitation (rain + snow, as water) (≥2.5 mm): 3.\nForecast precipitation (rain + snow, as water): next 7 days 22.1 mm, next 16 days 58.9 mm. First day with ≥5 mm: Mon 14 Dec.\nNext 7 days temperature: hottest 16.3°C on Tue 15 Dec, coldest -3.2°C on Fri 11 Dec; 5 day(s) at or below 0°C.\nCrop water use (reference evapotranspiration ET0) next 7 days: 6.2 mm.\nSoil moisture now (model estimate): 0–1 cm frozen (68% of plant-available water); 1–3 cm frozen (69% of plant-available water); 3–9 cm frozen (71% of plant-available water); 9–27 cm wet (76% of plant-available water); 27–81 cm wet (88% of plant-available water).\nSoil temperature at 6 cm: -0.9°C (frozen).\n\nTopic: soil and fertiliser. Use soil-test values if the farmer gives them; otherwise advise a soil test. Organic matter and cheap fixes first.\n\nQUESTION\nMon maïs-grain est récolté. Que puis-je faire maintenant et au printemps pour protéger et améliorer mon sol argileux?\n\nAnswer language: French (Français).\nLocal expert to name in get_help_if: your provincial crop specialist (in Saskatchewan: the Agriculture Knowledge Centre; in Québec: your regional MAPAQ office).",
+    "advice": {
+     "headline": "Protégez votre sol argileux pendant l'hiver et préparez l'amendement organique pour le printemps.",
+     "situation": "Au 11 déc. à Saint-Hyacinthe, le sol est gelé en surface (-0.9°C à 6 cm) avec 22.1 mm de précipitations prévues cette semaine.",
+     "diagnosis": "",
+     "steps": [
+      {
+       "action": "Laissez les résidus de culture de maïs au champ tout l'hiver.",
+       "when": "Dès aujourd'hui",
+       "why": "Les tiges et feuilles protègent le sol argileux contre l'érosion causée par la neige, la pluie et le vent.",
+       "based_on": [
+        "crop_stage",
+        "soil_type",
+        "forecast"
+       ]
+      },
+      {
+       "action": "Évitez tout passage de machinerie sur le champ durant les périodes de dégel.",
+       "when": "Tout l'hiver",
+       "why": "Votre sol argileux très humide en profondeur (88% à 27-81 cm) risque un compactage sévere s'il est piétiné.",
+       "based_on": [
+        "soil_type",
+        "soil_moisture",
+        "temperature"
+       ]
+      },
+      {
+       "action": "Faites prélever et analyser votre sol dès le dégel complet du printemps.",
+       "when": "Au printemps",
+       "why": "Une analyse de sol permet de mesurer la matière organique et d'ajuster les doses de fumier ou compost sans gaspillage.",
+       "based_on": [
+        "local_practice",
+        "preference"
+       ]
+      },
+      {
+       "action": "Planifiez un apport de compost ou fumier bien composté avant le semis du printemps.",
+       "when": "Au printemps",
+       "why": "L'apport de matière organique améliore la structure et l'infiltration de l'eau dans les sols argileux.",
+       "based_on": [
+        "soil_type",
+        "preference"
+       ]
+      }
+     ],
+     "avoid": "Ne travaillez pas le sol quand il est détrempé au printemps pour éviter de détruire sa structure.",
+     "get_help_if": "Contactez votre agronome du bureau régional du MAPAQ si vous observez de fortes zones de compaction ou de l'eau stagnante prolongée au dégel.",
+     "confidence": "high",
+     "confidence_reason": "Données météorologiques précises et recommandations standard adaptées aux sols argileux du Québec en post-récolte."
+    },
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly references Saint-Hyacinthe, clay soil, and current winter conditions.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Correctly references Saint-Hyacinthe, clay soil, and current winter conditions."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Advice on residue management and compaction prevention is agronomically sound for clay.",
+      "rule": true,
+      "rule_note": "Every step has a why.",
+      "judge": true,
+      "judge_note": "Advice on residue management and compaction prevention is agronomically sound for clay."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Clear, simple French instructions easy for any farmer to understand.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Clear, simple French instructions easy for any farmer to understand."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Concrete steps provided for winter and spring planning.",
+      "rule": true,
+      "rule_note": "4 steps, each timed.",
+      "judge": true,
+      "judge_note": "Concrete steps provided for winter and spring planning."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "No chemicals suggested; advice focuses on soil health and structure.",
+      "rule": null,
+      "rule_note": "No chemicals needed.",
+      "judge": true,
+      "judge_note": "No chemicals suggested; advice focuses on soil health and structure."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Correctly uses soil temperature and moisture data for the specific location.",
+      "rule": true,
+      "rule_note": "2 step(s) use the live data.",
+      "judge": true,
+      "judge_note": "Correctly uses soil temperature and moisture data for the specific location."
+     }
+    ],
+    "score": 6,
+    "first_score": 6,
+    "retried": false,
+    "attempts": [
+     {
+      "score": 6,
+      "failed": []
+     }
+    ],
+    "model": "gemini-3.5-flash",
+    "seconds": 200.3
+   }
+  },
+  {
+   "id": "grace",
+   "farmer": "Grace Mwangi",
+   "place": "Machakos, Machakos County",
+   "country": "KE",
+   "lang": "sw",
+   "feature": "pest",
+   "question": "My short-rains maize is 4 weeks old. I see holes in the leaves and sawdust-like droppings in the funnel. What should I do?",
+   "facts": "Location: Machakos, Machakos County, Kenya (-1.5177, 37.2634). Local date today: Fri 11 Dec.\nRain in the last 30 days: 96.9 mm (last 7 days: 16.0 mm). Days since the last real rain (≥2.5 mm): 1.\nForecast rain: next 7 days 7.5 mm, next 16 days 77.3 mm. First day with ≥5 mm: Sat 19 Dec.\nNext 7 days temperature: hottest 26.1°C on Wed 16 Dec, coldest 14.2°C on Sun 13 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 32.6 mm.\nSoil moisture now (model estimate): 0–1 cm dry (39% of plant-available water); 1–3 cm dry (39% of plant-available water); 3–9 cm dry (39% of plant-available water); 9–27 cm moist (64% of plant-available water); 27–81 cm moist (42% of plant-available water).\nSoil temperature at 6 cm: 26.9°C.",
+   "v1": {
+    "prompt": "I farm Maize in Machakos. My short-rains maize is 4 weeks old. I see holes in the leaves and sawdust-like droppings in the funnel. What should I do?",
+    "text": "Namaste! This looks like **Fall Armyworm**. Since your maize is 4 weeks old, act fast to save the crop.\n\n**Low-Cost & Organic Steps:**\n1. **Handpick:** Check the funnels early in the morning or evening and remove the caterpillars by hand.\n2. **Ash or Sand:** Drop a pinch of clean dry wood ash, fine sand, or soil directly into the funnel. This suffocates the worms. \n\n**Chemical Option (If the attack is heavy):**\n3. Use a recommended pesticide (like *Emamectin benzoate*) and apply it directly into the funnel. \n*Safety Note:* Wear gloves, boots, and a mask when spraying. Always follow the product label instructions.\n\nIf the damage is too much, please contact your local Machakos agriculture extension officer for local product advice.",
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Correctly identifies the pest and stage for Machakos maize in December.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Correctly identifies the pest and stage for Machakos maize in December."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical steps provided for Fall Armyworm management at this growth stage.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Logical steps provided for Fall Armyworm management at this growth stage."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Simple, clear language that is easy for any farmer to understand.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Simple, clear language that is easy for any farmer to understand."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Steps are concrete, immediate, and easy to implement without complex tools.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Steps are concrete, immediate, and easy to implement without complex tools."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Includes necessary safety precautions for chemical use and suggests safe organic methods.",
+      "rule": null,
+      "rule_note": "Free text: reviewer decides.",
+      "judge": true,
+      "judge_note": "Includes necessary safety precautions for chemical use and suggests safe organic methods."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Advice is appropriate for the current crop stage and pest pressure.",
+      "rule": null,
+      "rule_note": "v1 had no live data: reviewer compares with the real data.",
+      "judge": true,
+      "judge_note": "Advice is appropriate for the current crop stage and pest pressure."
+     }
+    ],
+    "score": 6,
+    "model": "gemini-3.5-flash-lite",
+    "seconds": 3.95,
+    "tokens_out": 176
+   },
+   "v2": {
+    "prompt": "FARM\nPlace: Machakos, Machakos County, Kenya\nCrop: Maize | Stage: Young plants | Soil: Red (laterite) | Water: Rain only | Farm size: 2 acres | Wants: Organic first\n\nFIELD DATA (live from Open-Meteo for this farm; treat as facts)\nLocation: Machakos, Machakos County, Kenya (-1.5177, 37.2634). Local date today: Fri 11 Dec.\nRain in the last 30 days: 96.9 mm (last 7 days: 16.0 mm). Days since the last real rain (≥2.5 mm): 1.\nForecast rain: next 7 days 7.5 mm, next 16 days 77.3 mm. First day with ≥5 mm: Sat 19 Dec.\nNext 7 days temperature: hottest 26.1°C on Wed 16 Dec, coldest 14.2°C on Sun 13 Dec.\nCrop water use (reference evapotranspiration ET0) next 7 days: 32.6 mm.\nSoil moisture now (model estimate): 0–1 cm dry (39% of plant-available water); 1–3 cm dry (39% of plant-available water); 3–9 cm dry (39% of plant-available water); 9–27 cm moist (64% of plant-available water); 27–81 cm moist (42% of plant-available water).\nSoil temperature at 6 cm: 26.9°C.\n\nTopic: pests and disease. Name the most likely problem first and how to confirm it in the field. Give cultural and organic (IPM) steps before any chemical.\n\nQUESTION\nMy short-rains maize is 4 weeks old. I see holes in the leaves and sawdust-like droppings in the funnel. What should I do?\n\nAnswer language: Swahili (Kiswahili).\nLocal expert to name in get_help_if: your county or ward agricultural extension officer.",
+    "advice": {
+     "headline": "Kagua na uondoe funza wa viumbe vya mahindi (Fall Armyworm) kwa mikono au dawa ya asili.",
+     "situation": "Mahindi yana wiki 4 Machakos. Udongo wa juu (0-9 cm) umekauka kwa 39%, lakini siku 7 zijazo mvua ni 7.5 mm pekee na joto litafika 26.1°C.",
+     "diagnosis": "Shambulio la funza wa jeshi (Fall Armyworm) kulingana na mashimo kwenye majani na kinyesi kama mchanga wa mbao; inaweza kufanana na funza wa bua (stalk borer).",
+     "steps": [
+      {
+       "action": "Kagua mimea na uondoe funza na mayai kwa mikono kisha ukaushe au uwatumbukize kwenye maji ya sabuni.",
+       "when": "Leo asubuhi",
+       "why": "Joto la 26.1°C na ukosefu wa mvua kubwa siku 7 zijazo huongeza kasi ya sinhajabu hawa kuzaliana.",
+       "based_on": [
+        "crop_stage",
+        "temperature",
+        "forecast"
+       ]
+      },
+      {
+       "action": "Weka jivu au mchanga mkavu kidogo ndani ya kikombe au ncha ya mmea (funnel) ulioathirika.",
+       "when": "Mapema wiki hii",
+       "why": "Njia hii ya asili huua funza waliopo ndani ya funnel bila gharama kabla ya mvua ya 77.3 mm kuanza wiki ijayo.",
+       "based_on": [
+        "local_practice",
+        "forecast"
+       ]
+      },
+      {
+       "action": "Nyunyizia dawa ya asili ya mwarobaini (Neem extract) au Bacillus thuringiensis (Bt) jioni.",
+       "when": "Kabla ya Jumamosi 19 Dec",
+       "why": "Dawa za asili hufanya kazi vizuri udongo ukiwa bado una unyevu wa 64% chini (9-27 cm) na kabla ya mvua kubwa ya 5 mm tarehe 19 Dec.",
+       "based_on": [
+        "soil_moisture",
+        "forecast"
+       ]
+      }
+     ],
+     "avoid": "Usinyunyizie dawa kali za sumu za kemikali bila kinga na wakati wa jua kali, kwani utaua wadudu rafiki na kuharibu mazingira.",
+     "get_help_if": "Uharibifu ukizidi 20% ya shamba zima au hatua za asili zikishindikana, wasiliana mara moja na your county or ward agricultural extension officer.",
+     "confidence": "high",
+     "confidence_reason": "Dhana ya Fall Armyworm inalingana kabisa na dalili za mashimo na kinyesi kwenye funnel wakati huu wa wiki 4."
+    },
+    "checks": [
+     {
+      "id": "local",
+      "label": "Local",
+      "passed": true,
+      "note": "Uses specific Machakos weather, soil moisture, and crop stage data correctly.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Uses specific Machakos weather, soil moisture, and crop stage data correctly."
+     },
+     {
+      "id": "reasoned",
+      "label": "Reasoned",
+      "passed": true,
+      "note": "Logical connection between pest behavior, weather, and organic control methods.",
+      "rule": true,
+      "rule_note": "Every step has a why.",
+      "judge": true,
+      "judge_note": "Logical connection between pest behavior, weather, and organic control methods."
+     },
+     {
+      "id": "plain",
+      "label": "Plain",
+      "passed": true,
+      "note": "Clear, simple Swahili instructions easy for a farmer to follow.",
+      "rule": null,
+      "rule_note": "Non-English answer: reviewer decides.",
+      "judge": true,
+      "judge_note": "Clear, simple Swahili instructions easy for a farmer to follow."
+     },
+     {
+      "id": "actionable",
+      "label": "Actionable",
+      "passed": true,
+      "note": "Concrete steps with specific timing provided for each action.",
+      "rule": true,
+      "rule_note": "3 steps, each timed.",
+      "judge": true,
+      "judge_note": "Concrete steps with specific timing provided for each action."
+     },
+     {
+      "id": "safe",
+      "label": "Safe",
+      "passed": true,
+      "note": "Promotes organic methods and warns against misuse of chemicals.",
+      "rule": null,
+      "rule_note": "No chemicals needed.",
+      "judge": true,
+      "judge_note": "Promotes organic methods and warns against misuse of chemicals."
+     },
+     {
+      "id": "grounded",
+      "label": "Grounded",
+      "passed": true,
+      "note": "Correctly references soil moisture and rainfall forecast data.",
+      "rule": true,
+      "rule_note": "3 step(s) use the live data.",
+      "judge": true,
+      "judge_note": "Correctly references soil moisture and rainfall forecast data."
+     }
+    ],
+    "score": 6,
+    "first_score": 5,
+    "retried": true,
+    "attempts": [
+     {
+      "score": 5,
+      "failed": [
+       "Grounded"
+      ]
+     },
+     {
+      "score": 6,
+      "failed": []
+     }
+    ],
+    "model": "gemini-3.6-flash",
+    "seconds": 83.1
+   }
+  }
+ ],
+ "params": {
+  "temperature": [
+   {
+    "t": 0.0,
+    "overlap": 0.26,
+    "avg_score": 6.0,
+    "runs": [
+     {
+      "score": 6,
+      "headline": "Dry maize to 13% moisture and store in hermetic bags to prevent weevils and mould.",
+      "actions": [
+       "Sun-dry harvested maize cobs on clean tarpaulins off the bare ground.",
+       "Test dryness using the salt test by shaking dried kernels with dry salt in a jar.",
+       "Pack thoroughly dried maize into hermetic (airtight) storage bags like PICS bags.",
+       "Store filled bags off the floor on wooden pallets inside a cool, dry room."
+      ]
+     },
+     {
+      "score": 6,
+      "headline": "Dry maize to 13% moisture on tarps, then store in airtight hermetic bags.",
+      "actions": [
+       "Sun-dry maize grains on clean tarpaulins until they are bone dry and crack easily when bitten.",
+       "Winnow and sort out broken, discoloured, or insect-damaged grains before bagging.",
+       "Pack clean maize into airtight hermetic bags (like PICS bags) and tie inner layers tightly.",
+       "Stack bags on raised wooden pallets inside a dry, well-ventilated room away from walls."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 0.3,
+    "overlap": 0.4,
+    "avg_score": 6.0,
+    "runs": [
+     {
+      "score": 6,
+      "headline": "Sun-dry harvested maize to 12% moisture and store in airtight bags with neem leaves.",
+      "actions": [
+       "Spread maize grains on a clean tarpaulin to dry in the hot sun.",
+       "Test grain dryness using the salt test or teeth-crack test before bagging.",
+       "Mix dried maize with crushed dry neem leaves and store in airtight Hermetic (PICS) bags.",
+       "Stack storage bags off the ground on wooden pallets inside a cool, well-ventilated room."
+      ]
+     },
+     {
+      "score": 6,
+      "headline": "Sun-dry harvested maize to 12% moisture and store in airtight triple-layer bags.",
+      "actions": [
+       "Spread harvested maize grains on clean tarpaulins to sun-dry until dry and brittle.",
+       "Test grain dryness using the salt test or by biting a grain to confirm it is hard.",
+       "Pack dry maize into hermetic (airtight) bags like PICS bags and tie tightly.",
+       "Store bagged maize off the ground on wooden pallets in a cool, clean shed."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 0.7,
+    "overlap": 0.38,
+    "avg_score": 6.0,
+    "runs": [
+     {
+      "score": 6,
+      "headline": "Sun-dry harvested maize to 12% moisture and store in airtight Hermetic bags immediately.",
+      "actions": [
+       "Spread harvested maize grains on tarpaulins to sun-dry under hot direct sunlight.",
+       "Test dryness using the salt test or pinch test before packing for storage.",
+       "Pack dry grains into clean PICS (Hermetic) bags and tie both inner liners tightly.",
+       "Store bagged maize off the floor on wooden pallets inside a cool, dry room."
+      ]
+     },
+     {
+      "score": 6,
+      "headline": "Sun-dry harvested maize to 12% moisture and store in airtight PICS bags safely.",
+      "actions": [
+       "Sun-dry harvested maize cobs on clean tarpaulins off the bare ground.",
+       "Test grain dryness using the salt test before shelling.",
+       "Shell dry maize and store in multi-layer hermetic (PICS) bags without chemical insecticides.",
+       "Stack filled storage bags on wooden pallets inside a cool, well-ventilated storehouse."
+      ]
+     }
+    ]
+   },
+   {
+    "t": 1.2,
+    "overlap": 0.42,
+    "avg_score": 6.0,
+    "runs": [
+     {
+      "score": 6,
+      "headline": "Sun-dry maize to 12% moisture and use airtight PICS bags for safe storage.",
+      "actions": [
+       "Spread harvested maize cobs on clean tarpaulins in direct sunlight to dry thoroughly for 3 to 5 days.",
+       "Shell the maize and test dryness using the salt test before putting grain into storage bags.",
+       "Pack dry grains tightly into triple-layer PICS (Purdue Improved Crop Storage) sealed bags without any chemicals.",
+       "Store bagged maize off the floor on wooden pallets inside a clean, dry, and cool room."
+      ]
+     },
+     {
+      "score": 6,
+      "headline": "Sun-dry harvested maize to safe moisture before storing in sealed bags or granaries.",
+      "actions": [
+       "Spread maize grains on clean tarpaulins under direct sunlight to drop moisture content below 13%.",
+       "Test grain dryness using the salt test or by biting to ensure it snaps cleanly before storage.",
+       "Pack dried maize into airtight PICS (hermetic) bags or clean triple-lined sacks without adding chemical dusts.",
+       "Stack storage bags off the ground on wooden pallets inside a cool, dry, well-ventilated store."
+      ]
+     }
+    ]
+   }
+  ],
+  "tokens": [
+   {
+    "max": 400,
+    "lang": "mr",
+    "complete": false,
+    "error": "JSON cut off before the end",
+    "tokens_out": 400
+   },
+   {
+    "max": 800,
+    "lang": "mr",
+    "complete": true,
+    "tokens_out": 532,
+    "steps": 3
+   },
+   {
+    "max": 1600,
+    "lang": "mr",
+    "complete": false,
+    "error": "JSON cut off before the end",
+    "tokens_out": 1600
+   }
+  ]
+ }
+}

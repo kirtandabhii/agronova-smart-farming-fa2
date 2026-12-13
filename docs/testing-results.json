@@ -1,0 +1,74 @@
+[
+ {
+  "device": "Desktop · Chromium",
+  "viewport": "1440×900",
+  "checks": {
+   "The 3D field draws": true,
+   "Page loads with live field data": true,
+   "No sideways scrolling": true,
+   "Choosing a farmer reloads their field": true,
+   "Shows progress while working": true,
+   "Answer arrives with steps, reasons and checklist": true,
+   "No sideways scrolling after answer": true,
+   "Feedback buttons respond": true,
+   "Testing page opens": true,
+   "Usage page opens": true,
+   "Leaf page opens": true,
+   "About page opens": true,
+   "No JavaScript errors": true
+  },
+  "load_seconds": 0.8,
+  "answer_seconds": 24.2,
+  "stamp": "Passed all 6 checks",
+  "errors": [],
+  "passed": true
+ },
+ {
+  "device": "Tablet · Chromium",
+  "viewport": "820×1180",
+  "checks": {
+   "The 3D field draws": true,
+   "Page loads with live field data": true,
+   "No sideways scrolling": true,
+   "Choosing a farmer reloads their field": true,
+   "Shows progress while working": true,
+   "Answer arrives with steps, reasons and checklist": true,
+   "No sideways scrolling after answer": true,
+   "Feedback buttons respond": true,
+   "Testing page opens": true,
+   "Usage page opens": true,
+   "Leaf page opens": true,
+   "About page opens": true,
+   "No JavaScript errors": true
+  },
+  "load_seconds": 0.8,
+  "answer_seconds": 45.3,
+  "stamp": "Passed all 6 checks",
+  "errors": [],
+  "passed": true
+ },
+ {
+  "device": "Phone · WebKit (Safari engine)",
+  "viewport": "390×664",
+  "checks": {
+   "The 3D field draws": true,
+   "Page loads with live field data": true,
+   "No sideways scrolling": true,
+   "Choosing a farmer reloads their field": true,
+   "Shows progress while working": true,
+   "Answer arrives with steps, reasons and checklist": true,
+   "No sideways scrolling after answer": true,
+   "Feedback buttons respond": true,
+   "Testing page opens": true,
+   "Usage page opens": true,
+   "Leaf page opens": true,
+   "About page opens": true,
+   "No JavaScript errors": true
+  },
+  "load_seconds": 0.8,
+  "answer_seconds": 18.4,
+  "stamp": "Passed all 6 checks",
+  "errors": [],
+  "passed": true
+ }
+]

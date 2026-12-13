@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Live field data in every prompt",
+    "detail": "FA-1 sent only the question, so Gemini had to guess the season and weather. FA-2 adds a FIELD DATA block from Open-Meteo: today's date, 30 days of rain, a 16-day forecast, heat, frost and soil moisture by depth.",
+    "fixes": "Grounded, Local"
+  },
+  {
+    "title": "Structured JSON answer instead of free text",
+    "detail": "A schema forces a headline, 3–5 timed steps, a one-sentence why for each step, what it is based on, one 'don't', and when to get help. Free-text replies came back as long paragraphs, tables or markdown that farmers can't use on WhatsApp.",
+    "fixes": "Reasoned, Actionable"
+  },
+  {
+    "title": "One topic per question",
+    "detail": "Each of the 5 features adds a focus line (e.g. 'name the most likely pest first and how to confirm it'). This splits a broad question into one narrow job, as the brief suggests.",
+    "fixes": "Actionable, Local"
+  },
+  {
+    "title": "Season and data sanity rule",
+    "detail": "The system instruction tells Gemini to check its advice against today's date and the data, and to say so plainly if something would be wrong (e.g. sowing into frozen or bone-dry soil).",
+    "fixes": "Safe, Local"
+  },
+  {
+    "title": "The right expert for each country",
+    "detail": "FA-1's instruction named the KVK (Krishi Vigyan Kendra), which only exists in India, with 'or agriculture officer' as a vague fallback. FA-2 names the Kisan Call Centre and KVK in India, a MoFA extension agent in Ghana, a provincial crop specialist in Canada and a county extension officer in Kenya.",
+    "fixes": "Local, Safe"
+  },
+  {
+    "title": "Stricter safety wording",
+    "detail": "Chemicals only as a last resort, only locally registered products, follow the label dose, gloves and mask, never a dose the model isn't sure of, never banned pesticides. A Python rule also blocks a list of banned products.",
+    "fixes": "Safe"
+  },
+  {
+    "title": "Plain-language target",
+    "detail": "'A 12-year-old could follow it; explain technical words in brackets.' The rule also measures reading ease on English answers.",
+    "fixes": "Plain"
+  },
+  {
+    "title": "More room for Indian scripts",
+    "detail": "max_output_tokens raised from 800 (FA-1) to 1600, because Marathi, Hindi and Gujarati use far more tokens per word and a JSON answer that gets cut off can't be read at all. If a model still runs past the limit, the same question now goes to the next model. Temperature stays at 0.3.",
+    "fixes": "Cut-off answers"
+  },
+  {
+    "title": "Live self-check with one rewrite",
+    "detail": "Every answer is scored on the 6-point checklist by Python rules and a second Gemini call. If anything fails, Gemini rewrites the answer once with the problems listed, and the better version is kept.",
+    "fixes": "All six"
+  },
+  {
+    "title": "India first: district, season and usual crops",
+    "detail": "For a farm in India the prompt now also gets one line with the taluka and district, the season (kharif, rabi or zaid), the usual soils and the other crops usually grown in that region, labelled as general knowledge and not a reading of the field. Sunil and Bhavna were re-tested with it on 12 December: both still scored 6/6. Bhavna's answer stayed on her cotton and did not drift to the region's winter crops. Her first draft failed Grounded (no step used the live data) and the rewrite fixed it; one run can't show whether the new line caused that.",
+    "fixes": "Local"
+  }
+]
